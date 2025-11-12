@@ -20,7 +20,7 @@ The full application is **deployed on a DigitalOcean Ubuntu server** with **NGIN
 ✅ Interactive visualization with Streamlit  
 ✅ Deployed on **DigitalOcean + NGINX** for public access  
 
-**🔗 Link App:** [http://165.232.129.108:8501](#) 
+**🔗 Link App:** [http://165.232.129.108:8501] 
 
 ---
 
@@ -56,6 +56,3 @@ The full application is **deployed on a DigitalOcean Ubuntu server** with **NGIN
 
 ---
 
-
-git clone https://github.com/huynhduongtien171003/Style-Transfer.git
-cd Style-Transfer
